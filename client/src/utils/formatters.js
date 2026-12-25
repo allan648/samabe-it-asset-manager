@@ -53,7 +53,7 @@ export const DEVICE_CATEGORIES = [
   'CCTV',
   'Smart Door',
   'Telepon',
-  'Old tv',
+  'Old TV',
   'Audio'
 ];
 

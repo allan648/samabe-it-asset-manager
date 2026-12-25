@@ -106,7 +106,7 @@ export async function initDatabase() {
       ['CCTV', 'Keamanan & CCTV', 'videocam', 'Kamera pengawas indoor & outdoor'],
       ['Smart Door', 'Keamanan Akses', 'door_front', 'Kunci pintu pintar Salto & RFID'],
       ['Telepon', 'Komunikasi VoIP', 'call', 'IP Phone kamar & back-of-house'],
-      ['Old tv', 'Elektronik Kamar', 'tv', 'Unit TV generasi sebelumnya'],
+      ['Old TV', 'Elektronik Kamar', 'tv', 'Unit TV generasi sebelumnya'],
       ['Audio', 'Sistem Audio', 'speaker', 'Soundbar & perangkat audio kamar']
     ];
     for (const [name, subCat, icon, desc] of starterCategories) {
@@ -116,6 +116,9 @@ export async function initDatabase() {
       );
     }
   }
+
+  // Standardize legacy 'Old tv' casing to 'Old TV'
+  await pool.query("UPDATE categories SET name = 'Old TV' WHERE BINARY name = 'Old tv'");
 
   // 4. Rooms table (normalized with area_id FK)
   await pool.query(`

@@ -4,7 +4,7 @@ export const CATEGORY_ICON_MAP = {
   'CCTV': 'videocam',
   'Smart Door': 'door_front',
   'Telepon': 'call',
-  'Old tv': 'tv',
+  'Old TV': 'tv',
   'Media Player': 'cast',
   'Audio': 'speaker'
 };
@@ -15,7 +15,7 @@ export const CATEGORY_LABEL_MAP = {
   'CCTV': 'Keamanan & CCTV',
   'Smart Door': 'Keamanan Akses',
   'Telepon': 'Komunikasi VoIP',
-  'Old tv': 'Elektronik Kamar',
+  'Old TV': 'Elektronik Kamar',
   'Media Player': 'Hiburan Kamar',
   'Audio': 'Sistem Audio'
 };
